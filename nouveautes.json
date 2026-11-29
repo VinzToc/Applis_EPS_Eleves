@@ -1,5 +1,12 @@
 [
  {
+  "v": "1.15.8",
+  "date": "2026-11-29",
+  "items": [
+   "Nouvelle application GroupRun : observe ton partenaire pendant sa course (tours, plots, rythme), puis échangez les rôles."
+  ]
+ },
+ {
   "v": "1.15.7",
   "date": "2026-11-28",
   "items": [

@@ -1,5 +1,13 @@
 [
  {
+  "v": "1.15.12",
+  "date": "2026-11-30",
+  "items": [
+   "Le portail « Applis EPS Élèves » devient « MesAppsEPS Élève » : nouveau nom et nouvelle icône (réinstalle l'appli pour voir l'icône).",
+   "Nouveau thème vert foncé (à la place du mauve) pour distinguer le portail élèves du portail professeur."
+  ]
+ },
+ {
   "v": "1.15.11",
   "date": "2026-11-30",
   "items": [

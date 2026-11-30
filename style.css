@@ -1,5 +1,5 @@
 
-:root{--bg:#0b0f2e;--tx:#eef3ff;--mut:rgba(238,243,255,.62);--glass:rgba(255,255,255,.07);--bd:rgba(255,255,255,.15);--c1:#c8ff2e;--c2:#ff7a14;--g1:rgba(138,77,255,.30);--g2:rgba(255,122,20,.22);--onc:#10131f;--c3:#ffb347;--nav:linear-gradient(135deg,#c8ff2e,#7ed321);--ok:#6ff0a0;--ko:#ff8f8f}
+:root{--bg:#08170f;--tx:#eef3ff;--mut:rgba(238,243,255,.62);--glass:rgba(255,255,255,.07);--bd:rgba(255,255,255,.15);--c1:#c8ff2e;--c2:#ff7a14;--g1:rgba(46,184,92,.30);--g2:rgba(255,122,20,.22);--onc:#10131f;--c3:#ffb347;--nav:linear-gradient(135deg,#c8ff2e,#7ed321);--ok:#6ff0a0;--ko:#ff8f8f}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);min-height:100vh;background:var(--bg);padding-bottom:100px;line-height:1.45}
 body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 8% 4%,var(--g1),transparent 55%),radial-gradient(ellipse at 94% 96%,var(--g2),transparent 55%)}
@@ -12,7 +12,7 @@ main{max-width:1000px;margin:auto;padding:0 12px}
 h2{margin:0 0 12px;font-size:.82rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--c1)}
 .btn{border:0;border-radius:13px;padding:11px 18px;font:inherit;font-weight:800;font-size:.9rem;letter-spacing:.03em;color:#fff;cursor:pointer;background:linear-gradient(135deg,#ffa21f,#ff5e00);box-shadow:0 6px 18px #ff5e0050,inset 0 1px 0 #ffffff55;text-shadow:0 1px 2px #0003;transition:transform .12s,filter .15s;display:inline-block;text-decoration:none}
 .btn:hover{filter:brightness(1.1)}.btn:active{transform:scale(.97)}.btn:disabled{opacity:.4;cursor:default}
-.btn.b{background:linear-gradient(135deg,#2f9bff,#0a4fd0);box-shadow:0 6px 18px #0a4fd055,inset 0 1px 0 #ffffff55}
+.btn.b{background:linear-gradient(135deg,#2eb85c,#12803f);box-shadow:0 6px 18px #12803f55,inset 0 1px 0 #ffffff55}
 .btn.r{background:rgba(255,255,255,.1);border:1.5px solid var(--bd);box-shadow:none;text-shadow:none}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
 label{display:block;font-weight:700;font-size:.8rem;letter-spacing:.04em;color:var(--mut);margin:10px 0}
@@ -48,7 +48,7 @@ nav button.act{color:var(--onc);border-color:transparent;background:var(--nav);b
 .foot{max-width:976px;margin:10px auto 0;padding:16px;text-align:center;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--bd);border-radius:20px;font-size:.86rem;color:var(--mut)}
 .foot a{color:var(--c1);font-weight:700}.foot>div{margin:6px 0}
 .foot .ic{display:inline-flex;width:44px;height:44px;margin:4px;align-items:center;justify-content:center;border-radius:14px;color:#fff;background:linear-gradient(#ffa21f,#ff5e00);box-shadow:0 4px 12px #ff5e0055,inset 0 1px 0 #ffffff66}
-.foot .ic:nth-child(2){background:linear-gradient(#2f9bff,#0a4fd0)}.foot .ic:nth-child(3){background:linear-gradient(#c040ff,#6a0fd0)}.foot .ic:nth-child(4){background:linear-gradient(#ff4d4d,#c00000)}
+.foot .ic:nth-child(2){background:linear-gradient(#2eb85c,#12803f)}.foot .ic:nth-child(3){background:linear-gradient(#c040ff,#6a0fd0)}.foot .ic:nth-child(4){background:linear-gradient(#ff4d4d,#c00000)}
 .foot a.ic{color:#fff}
 .foot svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .foot .own{display:block;margin:0 auto 6px;width:92px;height:92px;border-radius:22px;box-shadow:0 6px 18px #0006}
@@ -87,5 +87,5 @@ main{max-width:860px;padding:0 16px 40px}
 .doc a{color:var(--c1)}.toc{columns:2;font-size:.92rem}
 .sp{overflow-x:auto}
 .form label{display:block;font-weight:700;margin:12px 0}.form input,.form select,.form textarea{display:block;width:100%;margin-top:5px;padding:10px;border-radius:12px;border:1.5px solid var(--bd);font:inherit;background:rgba(0,0,0,.32);color:var(--tx)}
-.form button,.btnlink{display:inline-block;border:0;border-radius:13px;padding:11px 18px;font-weight:800;color:#fff;text-decoration:none;cursor:pointer;font-size:.95rem;background:linear-gradient(135deg,#2f9bff,#0a4fd0);box-shadow:0 6px 18px #0a4fd055}
+.form button,.btnlink{display:inline-block;border:0;border-radius:13px;padding:11px 18px;font-weight:800;color:#fff;text-decoration:none;cursor:pointer;font-size:.95rem;background:linear-gradient(135deg,#2eb85c,#12803f);box-shadow:0 6px 18px #12803f55}
 .doc a.btnlink{color:#fff}.note{font-size:.85rem;color:var(--mut)}

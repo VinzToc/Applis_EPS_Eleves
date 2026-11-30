@@ -1,9 +1,9 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Applis EPS Élèves</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#14151a">
+<title>MesAppsEPS Élève</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#08170f">
 <link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-maskable-192.png">
 <style>
-:root{--bg:#0b0f2e;--tx:#eef3ff;--mut:rgba(238,243,255,.62);--glass:rgba(255,255,255,.07);--bd:rgba(255,255,255,.15);--c1:#c8ff2e;--c2:#ff7a14;--g1:rgba(138,77,255,.30);--g2:rgba(255,122,20,.22);--onc:#10131f;--c3:#ffb347;--nav:linear-gradient(135deg,#c8ff2e,#7ed321);--ok:#6ff0a0;--ko:#ff8f8f}
+:root{--bg:#08170f;--tx:#eef3ff;--mut:rgba(238,243,255,.62);--glass:rgba(255,255,255,.07);--bd:rgba(255,255,255,.15);--c1:#c8ff2e;--c2:#ff7a14;--g1:rgba(46,184,92,.30);--g2:rgba(255,122,20,.22);--onc:#10131f;--c3:#ffb347;--nav:linear-gradient(135deg,#c8ff2e,#7ed321);--ok:#6ff0a0;--ko:#ff8f8f}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);min-height:100vh;background:var(--bg);padding-bottom:100px;line-height:1.45}
 body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 8% 4%,var(--g1),transparent 55%),radial-gradient(ellipse at 94% 96%,var(--g2),transparent 55%)}
@@ -16,7 +16,7 @@ main{max-width:1000px;margin:auto;padding:0 12px}
 h2{margin:0 0 12px;font-size:.82rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--c1)}
 .btn{border:0;border-radius:13px;padding:11px 18px;font:inherit;font-weight:800;font-size:.9rem;letter-spacing:.03em;color:#fff;cursor:pointer;background:linear-gradient(135deg,#ffa21f,#ff5e00);box-shadow:0 6px 18px #ff5e0050,inset 0 1px 0 #ffffff55;text-shadow:0 1px 2px #0003;transition:transform .12s,filter .15s;display:inline-block;text-decoration:none}
 .btn:hover{filter:brightness(1.1)}.btn:active{transform:scale(.97)}.btn:disabled{opacity:.4;cursor:default}
-.btn.b{background:linear-gradient(135deg,#2f9bff,#0a4fd0);box-shadow:0 6px 18px #0a4fd055,inset 0 1px 0 #ffffff55}
+.btn.b{background:linear-gradient(135deg,#2eb85c,#12803f);box-shadow:0 6px 18px #12803f55,inset 0 1px 0 #ffffff55}
 .btn.r{background:rgba(255,255,255,.1);border:1.5px solid var(--bd);box-shadow:none;text-shadow:none}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
 label{display:block;font-weight:700;font-size:.8rem;letter-spacing:.04em;color:var(--mut);margin:10px 0}
@@ -52,7 +52,7 @@ nav button.act{color:var(--onc);border-color:transparent;background:var(--nav);b
 .foot{max-width:976px;margin:10px auto 0;padding:16px;text-align:center;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--bd);border-radius:20px;font-size:.86rem;color:var(--mut)}
 .foot a{color:var(--c1);font-weight:700}.foot>div{margin:6px 0}
 .foot .ic{display:inline-flex;width:44px;height:44px;margin:4px;align-items:center;justify-content:center;border-radius:14px;color:#fff;background:linear-gradient(#ffa21f,#ff5e00);box-shadow:0 4px 12px #ff5e0055,inset 0 1px 0 #ffffff66}
-.foot .ic:nth-child(2){background:linear-gradient(#2f9bff,#0a4fd0)}.foot .ic:nth-child(3){background:linear-gradient(#c040ff,#6a0fd0)}.foot .ic:nth-child(4){background:linear-gradient(#ff4d4d,#c00000)}
+.foot .ic:nth-child(2){background:linear-gradient(#2eb85c,#12803f)}.foot .ic:nth-child(3){background:linear-gradient(#c040ff,#6a0fd0)}.foot .ic:nth-child(4){background:linear-gradient(#ff4d4d,#c00000)}
 .foot a.ic{color:#fff}
 .foot svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .foot .own{display:block;margin:0 auto 6px;width:92px;height:92px;border-radius:22px;box-shadow:0 6px 18px #0006}
@@ -90,15 +90,15 @@ ul.dn table{margin-top:8px;font-size:.8rem;background:rgba(0,0,0,.25);border-rad
 @media(max-width:520px){.cat .ct .tile{width:92px}.cat{padding:0 7px 0 8px}.cat .ct{gap:8px}}
 </style>
 <style id="titre-moderne">/* Titre en casse mixte + logo mis en valeur, aux couleurs du logo */
-header h1{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif!important;font-style:italic!important;font-weight:900!important;text-transform:none!important;letter-spacing:.005em!important;line-height:1.08;font-size:2.05rem!important;background:none!important;-webkit-text-stroke:0!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 2px 0 #0a1030,0 4px 12px rgba(0,0,0,.45)!important}
-header h1 .tm{background:linear-gradient(180deg,#ffd25a,#f6922d 72%)!important;-webkit-background-clip:text!important;background-clip:text!important;color:#f6922d!important;-webkit-text-fill-color:transparent!important;text-shadow:none!important;filter:drop-shadow(0 2px 0 #0a1030)}
+header h1{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif!important;font-style:italic!important;font-weight:900!important;text-transform:none!important;letter-spacing:.005em!important;line-height:1.08;font-size:2.05rem!important;background:none!important;-webkit-text-stroke:0!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 2px 0 #0a1c13,0 4px 12px rgba(0,0,0,.45)!important}
+header h1 .tm{background:linear-gradient(180deg,#ffd25a,#f6922d 72%)!important;-webkit-background-clip:text!important;background-clip:text!important;color:#f6922d!important;-webkit-text-fill-color:transparent!important;text-shadow:none!important;filter:drop-shadow(0 2px 0 #0a1c13)}
 header h1 small,header h1 em{font-style:normal!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important}
 header img{border-radius:22%!important;box-shadow:0 0 0 2px rgba(255,255,255,.3),0 0 22px rgba(42,181,218,.45),0 6px 16px rgba(0,0,0,.4)!important;transition:transform .3s}
 header img:hover{transform:rotate(-5deg) scale(1.05)}
 @media(max-width:520px){header h1{font-size:calc(2.05rem * .8)!important}}
 .hd h1{font-size:1.45rem!important}</style>
 <style>.bkb{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:rgba(255,176,32,.14);border:1.5px solid rgba(255,176,32,.55);border-radius:16px;padding:12px 16px;margin-bottom:16px;font-weight:700;color:#ffe08a}.bkb[hidden]{display:none}</style></head><body>
-<header><img src="icons/logo.png" alt="Logo"><div><h1>Applis EPS <span class="tm">Élèves</span></h1><p>Tes outils pour les séances d'EPS</p></div></header>
+<header><img src="icons/logo.png" alt="Logo"><div><h1>MesAppsEPS <span class="tm">Élève</span></h1><p>Tes outils pour les séances d'EPS</p></div></header>
 <main>
  <div id="bkb" class="bkb" hidden><span id="bkt"></span><button class="btn b" id="bkn">💾 Sauvegarder</button></div>
  <div class="card"><h2>👤 Qui es-tu ?</h2>
@@ -143,7 +143,7 @@ async function bkSauver(){try{const d=await EPS.open(),L=await EPS.all(),ls={};K
  const o={format:'EPSEleves-sauvegarde-complete',v:1,date:new Date().toISOString(),eleves:L,stockage:ls};
  const e=await ELEVE.courant(),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(o)],{type:'application/json'}));a.download='Mes_donnees_EPS_sauvegarde_'+(e?e.nom.replace(/[^\w-]+/g,'_')+'_':'')+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();
  try{localStorage.setItem(BK,Date.now())}catch(x){}bkBanner()}catch(x){alert('❌ '+x.message)}}
-async function bkRestaurer(f){const o=JSON.parse(await f.text());if(!o||o.format!=='EPSEleves-sauvegarde-complete'||!Array.isArray(o.eleves))throw new Error('Ce fichier n’est pas une sauvegarde complète de Applis EPS Élèves.');
+async function bkRestaurer(f){const o=JSON.parse(await f.text());if(!o||o.format!=='EPSEleves-sauvegarde-complete'||!Array.isArray(o.eleves))throw new Error('Ce fichier n’est pas une sauvegarde complète de MesAppsEPS Élève.');
  if(!confirm('Restaurer cette sauvegarde du '+new Date(o.date).toLocaleString('fr-FR')+' ?\nTes données actuelles sur cet appareil seront remplacées.'))return null;
  const d=await EPS.open();await new Promise((ok,ko)=>{const t=d.transaction('eleves','readwrite'),st=t.objectStore('eleves');st.clear();o.eleves.forEach(e=>st.put(e));t.oncomplete=ok;t.onerror=()=>ko(t.error)});
  for(const k in o.stockage||{})if(KEYS.includes(k))try{localStorage.setItem(k,o.stockage[k])}catch(x){}

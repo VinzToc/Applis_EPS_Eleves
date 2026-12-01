@@ -1,5 +1,12 @@
 [
  {
+  "v": "1.15.15",
+  "date": "2026-12-01",
+  "items": [
+   "Correctif iPhone : plus de zoom automatique de Safari à la saisie dans les champs d'identification."
+  ]
+ },
+ {
   "v": "1.15.14",
   "date": "2026-12-01",
   "items": [
